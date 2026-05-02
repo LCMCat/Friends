@@ -1,0 +1,20 @@
+{
+  "id": "friends",
+  "name": "Friends",
+  "version": "1.0.0",
+  "description": "Hypixel-style Friends System for Velocity",
+  "authors": ["Cation"],
+  "dependencies": [],
+  "main": "com.friends.FriendsPlugin",
+  "commands": [
+    {
+      "name": "friend",
+      "aliases": ["f"],
+      "description": "好友系统主命令"
+    },
+    {
+      "name": "privacy",
+      "description": "隐私设置命令"
+    }
+  ]
+}
